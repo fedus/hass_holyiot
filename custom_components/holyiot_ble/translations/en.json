@@ -1,0 +1,36 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Choose a Holyiot tag",
+        "data": { "address": "Device" }
+      },
+      "bluetooth_confirm": {
+        "description": "Set up {name}?"
+      }
+    },
+    "abort": {
+      "already_configured": "This tag is already configured.",
+      "no_devices_found": "No Holyiot tags (service data 0x5242) seen by any Bluetooth adapter or proxy.",
+      "not_supported": "This device does not send the Holyiot sensor frame."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Holyiot tag options",
+        "data": {
+          "vibration_code": "Vibration event code",
+          "button_code": "Button event code",
+          "off_delay": "Vibration off delay"
+        },
+        "data_description": {
+          "vibration_code": "Value of byte 10 that means vibration, in decimal (stock firmware: 4 = 0x04).",
+          "button_code": "Value of byte 10 that means a button press, in decimal (stock firmware: 6 = 0x06). -1 disables the Button event entity.",
+          "off_delay": "Seconds without a vibration frame before Vibration turns off."
+        }
+      }
+    }
+  }
+}
